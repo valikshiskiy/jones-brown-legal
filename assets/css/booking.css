@@ -1,0 +1,92 @@
+.masthead_area {
+  background-color: var(--clr-bg-deep);
+}
+.process_steps_block {
+  padding: 100px 0;
+  color: var(--clr-txt-white);
+  background-color: var(--clr-bg-deep);
+}
+.process_steps_list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 36px;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+.process_step_card {
+  display: flex;
+  align-items: center;
+  padding: 70px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+.process_step_id {
+  flex: 0 0 50%;
+  line-height: 0.8;
+}
+.process_step_body {
+  display: flex;
+  flex: 0 0 50%;
+  flex-direction: column;
+  gap: 56px;
+}
+.engagement_cta_block {
+  padding: 120px 0 220px;
+  color: var(--clr-txt-white);
+  background-color: var(--clr-bg-deep);
+}
+.engagement_cta_wrap {
+  display: flex;
+  align-items: center;
+}
+.engagement_cta_wrap h2 {
+  flex: 0 0 50%;
+}
+.booking_submit_btn {
+  padding: 16px 32px;
+  color: var(--clr-bg-deep);
+  font-weight: 500;
+  cursor: pointer;
+  background-color: #ffffff;
+  border: none;
+  border-radius: 100px;
+  transition: opacity 0.3s;
+}
+.booking_submit_btn:hover {
+  opacity: 0.9;
+}
+@media (max-width: 1279px) {
+  .process_step_card {
+    padding: 60px 0;
+  }
+  .engagement_cta_block {
+    padding: 0 0 100px;
+  }
+  .engagement_cta_wrap {
+    justify-content: space-between;
+  }
+  .engagement_cta_wrap h2 {
+    flex: auto;
+  }
+}
+@media (max-width: 799px) {
+  .process_steps_block {
+    padding: 64px 0;
+  }
+  .process_step_card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 48px 0;
+    gap: 40px;
+  }
+  .process_step_id,
+  .process_step_body {
+    flex: none;
+  }
+  .engagement_cta_block {
+    padding: 0 0 64px;
+  }
+  .engagement_cta_wrap {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 56px;
+  }
+}
